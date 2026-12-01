@@ -240,6 +240,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Tree
 |  |
 | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/vikram-godara/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vikram-godara/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
 |  |
@@ -282,4 +283,12 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/vikram-godara/LeetCode/tree/master/0141-linked-list-cycle) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/vikram-godara/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/vikram-godara/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
