@@ -244,6 +244,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Tree
 |  |
 | ------- |
+| [0450-delete-node-in-a-bst](https://github.com/vikram-godara/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/vikram-godara/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vikram-godara/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Design
@@ -292,10 +293,12 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 ## Binary Search Tree
 |  |
 | ------- |
+| [0450-delete-node-in-a-bst](https://github.com/vikram-godara/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/vikram-godara/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0450-delete-node-in-a-bst](https://github.com/vikram-godara/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/vikram-godara/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Combinatorics
 |  |
