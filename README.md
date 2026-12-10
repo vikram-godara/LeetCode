@@ -368,6 +368,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [0577-employee-bonus](https://github.com/vikram-godara/LeetCode/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/vikram-godara/LeetCode/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/vikram-godara/LeetCode/tree/master/0595-big-countries) |
+| [0619-biggest-single-number](https://github.com/vikram-godara/LeetCode/tree/master/0619-biggest-single-number) |
 | [1068-product-sales-analysis-i](https://github.com/vikram-godara/LeetCode/tree/master/1068-product-sales-analysis-i) |
 | [1070-product-sales-analysis-iii](https://github.com/vikram-godara/LeetCode/tree/master/1070-product-sales-analysis-iii) |
 | [1148-article-views-i](https://github.com/vikram-godara/LeetCode/tree/master/1148-article-views-i) |
