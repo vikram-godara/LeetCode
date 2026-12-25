@@ -91,6 +91,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0049-group-anagrams](https://github.com/vikram-godara/LeetCode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/vikram-godara/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/vikram-godara/LeetCode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/vikram-godara/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/vikram-godara/LeetCode/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/vikram-godara/LeetCode/tree/master/0264-ugly-number-ii) |
@@ -112,6 +113,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/vikram-godara/LeetCode/tree/master/0002-add-two-numbers) |
+| [0202-happy-number](https://github.com/vikram-godara/LeetCode/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/vikram-godara/LeetCode/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/vikram-godara/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0319-bulb-switcher](https://github.com/vikram-godara/LeetCode/tree/master/0319-bulb-switcher) |
@@ -198,6 +200,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/vikram-godara/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/vikram-godara/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/vikram-godara/LeetCode/tree/master/0202-happy-number) |
 | [0876-middle-of-the-linked-list](https://github.com/vikram-godara/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vikram-godara/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1768-merge-strings-alternately](https://github.com/vikram-godara/LeetCode/tree/master/1768-merge-strings-alternately) |
@@ -337,6 +340,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/vikram-godara/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/vikram-godara/LeetCode/tree/master/0202-happy-number) |
 ## Binary Search Tree
 |  |
 | ------- |
