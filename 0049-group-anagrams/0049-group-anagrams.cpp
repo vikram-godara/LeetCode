@@ -5,8 +5,6 @@ public:
         unordered_map<string,vector<string>>mp;
 
         for(auto c : strs){
-            vector<int>arr(26,0);
-            for(char r : c) arr[r-'a']++;
             string t = c;
             ranges::sort(t);
             mp[t].push_back(c);
