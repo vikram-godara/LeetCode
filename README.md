@@ -21,6 +21,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [1202-smallest-string-with-swaps](https://github.com/vikram-godara/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1657-determine-if-two-strings-are-close](https://github.com/vikram-godara/LeetCode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/vikram-godara/LeetCode/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vikram-godara/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/vikram-godara/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vikram-godara/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/vikram-godara/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -121,6 +122,7 @@ Backup by [SyncLeet](https://chromewebstore.google.com/detail/syncleet/maoikpiio
 | [1248-count-number-of-nice-subarrays](https://github.com/vikram-godara/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1357-apply-discount-every-n-orders](https://github.com/vikram-godara/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1657-determine-if-two-strings-are-close](https://github.com/vikram-godara/LeetCode/tree/master/1657-determine-if-two-strings-are-close) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vikram-godara/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vikram-godara/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vikram-godara/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/vikram-godara/LeetCode/tree/master/2295-replace-elements-in-an-array) |
